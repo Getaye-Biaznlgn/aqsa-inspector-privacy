@@ -94,12 +94,9 @@ We may update this Privacy Policy from time to time. The “Last updated” date
 
 ## 13. Contact us
 For privacy questions, data requests, or complaints related to AQCA Inspector:
-**Data controller / operator**  
+**Data controller/operator**  
 ANRS Agricultural Quality and Control Authority (AQCA)  
 Amhara National Regional State, Ethiopia  
-**App developer (technical)**  
-Pixel Addis Solutions PLC  
-Website: [https://pixeladdis.com](https://pixeladdis.com)  
 **Privacy contact email:** `info@aqca.gov.et`
 
 
